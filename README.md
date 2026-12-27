@@ -1,18 +1,11 @@
 # Nabil Chabab
 
-I'm a second-year PhD student in mathematics and computer science at the Computer Science Research Laboratory (LaRI), Faculty of Sciences, Mohammed Premier University, Oujda, Morocco, supervised by Prof. Mohammed Gabli. I also teach mathematics in high school.
+I'm a second-year PhD student in mathematics and computer science at the Computer Science Research Laboratory (LaRI), Faculty of Sciences, Mohammed Premier University, Oujda, Morocco.
 
-## What I work on
 
-I build hybrid systems where metaheuristics and machine learning help each other, with the fitness function at the center. Most of my work is about healthcare:
 
-- patient prioritization in emergency departments
-- hospital service optimization with queueing models, discrete event simulation and simulated annealing
-- multi-objective feature selection for medical data
 
-## Publication
 
-N. Chabab, M. Gabli. *A Hybrid Approach of Machine Learning, Deep Learning and Metaheuristics for Patient Prioritization in Emergency Department.* Neural Computing and Applications, Springer Nature, accepted 2026.
 
 ## Tools
 
